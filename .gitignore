@@ -1,0 +1,6 @@
+# Directories
+.idea/
+.vs/
+Binaries/
+Intermediate/
+Saved/
