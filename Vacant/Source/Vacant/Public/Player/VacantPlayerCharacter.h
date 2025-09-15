@@ -6,6 +6,8 @@
 #include "GameFramework/Character.h"
 #include "VacantPlayerCharacter.generated.h"
 
+struct FInputActionValue;
+
 UCLASS()
 class VACANT_API AVacantPlayerCharacter : public ACharacter
 {
@@ -14,4 +16,9 @@ class VACANT_API AVacantPlayerCharacter : public ACharacter
 public:
 	AVacantPlayerCharacter();
 	virtual ~AVacantPlayerCharacter() override = default;
+
+#pragma region Actions
+	void Move(const FInputActionValue& Value);
+	void Look(const FInputActionValue& Value);
+#pragma endregion Actions
 };
